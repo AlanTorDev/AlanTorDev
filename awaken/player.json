@@ -48,29 +48,7 @@
       "percentile": 0
     }
   ],
-  "events": [
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "4",
-      "to": "5",
-      "at": "2026-11-21T22:09:39.992Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "polyglot",
-      "from": "2",
-      "to": "3",
-      "at": "2026-11-21T22:09:39.992Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "collector",
-      "from": "1",
-      "to": "2",
-      "at": "2026-11-21T22:09:39.992Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -100,7 +78,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 37
+      "value": 38
     },
     {
       "id": "early-bird",
@@ -200,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-28",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-11-27",
         "cleared": 0,
@@ -446,5 +429,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-11-28T00:30:58.392Z"
+  "syncedAt": "2026-11-28T22:44:25.235Z"
 }
