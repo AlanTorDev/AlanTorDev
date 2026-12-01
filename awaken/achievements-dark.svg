@@ -108,7 +108,7 @@
 <use href="#i-gate" x="40" y="280" width="20" height="20" fill="#ffffff"/>
 <text x="80" y="282" class="strong" fill="#ffffff">Gate Opener</text>
 <path transform="translate(37 318)" d="M0 3 3 0 6 3 3 6Z" fill="#00f0ff"/><path transform="translate(47 318)" d="M0 3 3 0 6 3 3 6Z" fill="#313644"/><path transform="translate(57 318)" d="M0 3 3 0 6 3 3 6Z" fill="#313644"/>
-<text x="80" y="301" class="caption" fill="#ffffff">14 / 20</text>
+<text x="80" y="301" class="caption" fill="#ffffff">13 / 20</text>
 <text x="80" y="317" class="code" fill="#848ead">REPOS THIS YEAR</text>
 </g>
 <g>
@@ -271,5 +271,5 @@
 <text x="80" y="605" class="caption" fill="#ffffff">7 / 10</text>
 <text x="80" y="621" class="code" fill="#848ead">QUEST KINDS</text>
 </g>
-<text x="820" y="646" class="code" fill="#848ead" text-anchor="end">@AlanTorDev · SYNCED 2026-11-29</text>
+<text x="820" y="646" class="code" fill="#848ead" text-anchor="end">@AlanTorDev · SYNCED 2026-12-01</text>
 </svg>
