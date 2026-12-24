@@ -1,8 +1,8 @@
 {
   "login": "AlanTorDev",
-  "level": 4,
+  "level": 5,
   "overall": "C",
-  "overallPercentile": 0.6186909085371888,
+  "overallPercentile": 0.6218071593869983,
   "layout": "custom",
   "class": {
     "name": "Blade Master",
@@ -13,9 +13,9 @@
   "stats": [
     {
       "code": "STR",
-      "value": 71,
+      "value": 72,
       "rank": "D",
-      "percentile": 0.5964641287983949
+      "percentile": 0.5998578142364807
     },
     {
       "code": "AGI",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 13,
+      "value": 14,
       "rank": "S",
-      "percentile": 0.9697425344997549
+      "percentile": 0.9762310688639344
     },
     {
       "code": "LUK",
@@ -48,7 +48,15 @@
       "percentile": 0
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "level",
+      "subject": "Level",
+      "from": "4",
+      "to": "5",
+      "at": "2026-12-24T21:57:14.176Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -68,7 +76,7 @@
     {
       "id": "relentless",
       "tier": 0,
-      "value": 71
+      "value": 72
     },
     {
       "id": "unbroken",
@@ -78,7 +86,7 @@
     {
       "id": "night-owl",
       "tier": 2,
-      "value": 38
+      "value": 37
     },
     {
       "id": "early-bird",
@@ -88,12 +96,12 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 11
+      "value": 10
     },
     {
       "id": "gate-opener",
       "tier": 1,
-      "value": 13
+      "value": 14
     },
     {
       "id": "raider",
@@ -143,7 +151,7 @@
     {
       "id": "diligent",
       "tier": 0,
-      "value": 19
+      "value": 21
     },
     {
       "id": "daily-grinder",
@@ -158,7 +166,7 @@
     {
       "id": "quest-hunter",
       "tier": 0,
-      "value": 24
+      "value": 25
     },
     {
       "id": "boss-slayer",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-24",
+        "cleared": 1,
+        "total": 3
+      },
       {
         "date": "2026-12-23",
         "cleared": 0,
@@ -472,17 +485,12 @@
         "date": "2026-10-25",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-24",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 1,
     "run": 0,
     "bestRun": 1,
-    "questsDone": 24,
+    "questsDone": 25,
     "bosses": [
       "2026-11-16",
       "2026-10-19",
@@ -499,5 +507,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-23T21:54:24.145Z"
+  "syncedAt": "2026-12-24T21:57:14.176Z"
 }
