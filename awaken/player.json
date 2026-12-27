@@ -103,7 +103,7 @@
     {
       "id": "weekend-warrior",
       "tier": 0,
-      "value": 10
+      "value": 16
     },
     {
       "id": "gate-opener",
@@ -153,12 +153,12 @@
     {
       "id": "berserker",
       "tier": 1,
-      "value": 29
+      "value": 17
     },
     {
       "id": "diligent",
       "tier": 0,
-      "value": 21
+      "value": 19
     },
     {
       "id": "daily-grinder",
@@ -193,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-27",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-26",
         "cleared": 0,
@@ -487,11 +492,6 @@
         "date": "2026-10-28",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-27",
-        "cleared": 1,
-        "total": 3
       }
     ],
     "perfectDays": 1,
@@ -514,5 +514,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-26T20:48:36.287Z"
+  "syncedAt": "2026-12-27T21:24:43.880Z"
 }
