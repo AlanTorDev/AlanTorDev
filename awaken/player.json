@@ -55,13 +55,6 @@
       "from": "0",
       "to": "1",
       "at": "2026-12-25T21:55:24.826Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "4",
-      "to": "5",
-      "at": "2026-12-24T21:57:14.176Z"
     }
   ],
   "achievements": [
@@ -193,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-31",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-30",
         "cleared": 0,
@@ -487,11 +485,6 @@
         "date": "2026-11-01",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-31",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 1,
@@ -514,5 +507,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-30T23:40:23.671Z"
+  "syncedAt": "2026-12-31T22:37:30.035Z"
 }
